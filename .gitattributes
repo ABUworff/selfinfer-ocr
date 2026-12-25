@@ -1,0 +1,9 @@
+# 统一行尾：仓库内一律 LF，避免不同平台的 CRLF 造成无意义 diff。
+* text=auto eol=lf
+
+# 二进制文件不做行尾转换
+*.onnx binary
+*.wbin binary
+*.wgraph binary
+*.dll binary
+*.exe binary

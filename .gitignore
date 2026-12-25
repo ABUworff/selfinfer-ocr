@@ -1,0 +1,42 @@
+# 构建输出目录
+/bin/
+/build/
+/dist/
+/out/
+
+# Go 工作区与临时产物
+go.work
+go.work.sum
+*.test
+*.tmp
+*.log
+
+# 编译中间产物
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# 运行时与模型：绝不入库
+# （第三方 DLL、ONNX 模型、.wbin/.wgraph 权重都属于再分发物，见 THIRD_PARTY_NOTICES.md）
+*.dll
+*.onnx
+*.wbin
+*.wgraph
+/runtime/
+/models/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 注意：这里刻意不忽略 *.exe。
+# 可执行文件按约定走 Releases 发布，不进仓库；但也不要用通配规则把它挡住，
+# 以免需要单独提交某个二进制时无法加入。
